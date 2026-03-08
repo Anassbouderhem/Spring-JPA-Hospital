@@ -1,0 +1,13 @@
+C:\Users\ANAS\Desktop\SpringHospital\src\main\java\org\example\springhospital\entities\Consultation.java
+C:\Users\ANAS\Desktop\SpringHospital\src\main\java\org\example\springhospital\entities\Medecin.java
+C:\Users\ANAS\Desktop\SpringHospital\src\main\java\org\example\springhospital\entities\Patient.java
+C:\Users\ANAS\Desktop\SpringHospital\src\main\java\org\example\springhospital\entities\RendezVous.java
+C:\Users\ANAS\Desktop\SpringHospital\src\main\java\org\example\springhospital\entities\StatusRDV.java
+C:\Users\ANAS\Desktop\SpringHospital\src\main\java\org\example\springhospital\repositories\ConsultationRepository.java
+C:\Users\ANAS\Desktop\SpringHospital\src\main\java\org\example\springhospital\repositories\MedecinRepository.java
+C:\Users\ANAS\Desktop\SpringHospital\src\main\java\org\example\springhospital\repositories\PatientRepository.java
+C:\Users\ANAS\Desktop\SpringHospital\src\main\java\org\example\springhospital\repositories\RendezVousRepository.java
+C:\Users\ANAS\Desktop\SpringHospital\src\main\java\org\example\springhospital\service\HospitalServiceImpl.java
+C:\Users\ANAS\Desktop\SpringHospital\src\main\java\org\example\springhospital\service\IHospitalService.java
+C:\Users\ANAS\Desktop\SpringHospital\src\main\java\org\example\springhospital\SpringHospitalApplication.java
+C:\Users\ANAS\Desktop\SpringHospital\src\main\java\org\example\springhospital\web\PatientRestController.java

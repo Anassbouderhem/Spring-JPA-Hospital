@@ -1,0 +1,13 @@
+org\example\springhospital\service\HospitalServiceImpl.class
+org\example\springhospital\web\PatientRestController.class
+org\example\springhospital\entities\Medecin.class
+org\example\springhospital\entities\Patient.class
+org\example\springhospital\entities\RendezVous.class
+org\example\springhospital\service\IHospitalService.class
+org\example\springhospital\entities\StatusRDV.class
+org\example\springhospital\repositories\PatientRepository.class
+org\example\springhospital\SpringHospitalApplication.class
+org\example\springhospital\repositories\RendezVousRepository.class
+org\example\springhospital\repositories\ConsultationRepository.class
+org\example\springhospital\entities\Consultation.class
+org\example\springhospital\repositories\MedecinRepository.class
