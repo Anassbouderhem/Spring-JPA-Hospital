@@ -5,6 +5,7 @@ import org.example.springhospital.repositories.ConsultationRepository;
 import org.example.springhospital.repositories.MedecinRepository;
 import org.example.springhospital.repositories.PatientRepository;
 import org.example.springhospital.repositories.RendezVousRepository;
+import org.example.springhospital.service.IHospitalService;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -23,7 +24,7 @@ public class SpringHospitalApplication {
 
 
     @Bean
-    CommandLineRunner start(PatientRepository patientRepository, MedecinRepository medecinRepository, RendezVousRepository rendezVousRepository, ConsultationRepository consultationRepository){
+    CommandLineRunner start(IHospitalService  hospitalService, PatientRepository patientRepository, RendezVousRepository rendezVousRepository,MedecinRepository medecinRepository){
         return args -> {
             Stream.of("Ali","Said","Fatima")
                     .forEach(name->{
@@ -32,7 +33,7 @@ public class SpringHospitalApplication {
                         patient.setEmail("patient@hospital.com");
                         patient.setDateNaissance(LocalDate.of(2000,1,1));
                         patient.setMalade(false);
-                        patientRepository.save(patient);
+                        hospitalService.savePatient(patient);
                     });
             Stream.of("anass","yahya","meryam")
                     .forEach(name->{
@@ -40,7 +41,7 @@ public class SpringHospitalApplication {
                         medecin.setNom(name);
                         medecin.setEmail(name+"-med@hospital.com");
                         medecin.setSpecialite("Cardiologie");
-                        medecinRepository.save(medecin);
+                        hospitalService.saveMedecin(medecin);
                     });
             Patient patient=patientRepository.findPatientByNom("Said");
             Medecin medecin = medecinRepository.findMedecinByNom("yahya");
@@ -49,14 +50,14 @@ public class SpringHospitalApplication {
             rendezVous.setStatus(StatusRDV.DONE);
             rendezVous.setMedecin(medecin);
             rendezVous.setPatient(patient);
-            rendezVousRepository.save(rendezVous);
+            hospitalService.saveRDV(rendezVous);
 
-            RendezVous rdv=rendezVousRepository.findById(1L).orElse(null);
+            RendezVous rdv=rendezVousRepository.findAll().get(0);
             Consultation consultation=new Consultation();
             consultation.setDateConsultation(rdv.getDate());
             consultation.setRendezVous(rdv);
             consultation.setRapport("Rapport de la consultation .....");
-            consultationRepository.save(consultation);
+            hospitalService.saveConsultation(consultation);
         };
     }
     }
