@@ -5,8 +5,8 @@ import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
+import java.time.LocalDate;
 import java.util.Collection;
-import java.util.Date;
 @Entity
 @Data @NoArgsConstructor @AllArgsConstructor
 public class Patient {
@@ -15,7 +15,7 @@ public class Patient {
     private String nom;
     private String email;
     @Temporal(TemporalType.DATE)
-    private Date dateNaissance;
+    private LocalDate dateNaissance;
     private boolean malade;
     @OneToMany(mappedBy = "patient", fetch = FetchType.LAZY)
     private Collection<RendezVous> rendezVous;
